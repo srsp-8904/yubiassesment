@@ -1,0 +1,329 @@
+[
+  {
+    "coupon_rate": 0.0802,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INE4EA4Q9OM4",
+    "issue_date": "2022-12-07",
+    "maturity": "2034-10-26",
+    "clean_price": 98.9926
+  },
+  {
+    "coupon_rate": 0.1086,
+    "frequency": 12,
+    "day_count": "30E/360",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INEEKCTBR4Y1",
+    "issue_date": "2024-06-07",
+    "maturity": "2039-01-23",
+    "yield": 0.12407
+  },
+  {
+    "coupon_rate": 0.0844,
+    "frequency": 2,
+    "day_count": "ACT/ACT-ICMA",
+    "bdc": "FOLLOWING",
+    "eom": true,
+    "isin": "INE1T06YW80O",
+    "issue_date": "2023-01-07",
+    "maturity": "2040-01-22",
+    "spread": 0.03228
+  },
+  {
+    "coupon_rate": 0.106,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "bdc": "MODIFIED_FOLLOWING",
+    "isin": "INEU8GNRSHE4",
+    "issue_date": "2025-03-07",
+    "maturity": "2038-12-31",
+    "amortization": [
+      {
+        "date": "2038-09-30",
+        "fraction": 0.2
+      },
+      {
+        "date": "2038-06-30",
+        "fraction": 0.2
+      },
+      {
+        "date": "2038-03-31",
+        "fraction": 0.2
+      }
+    ],
+    "spread": 0.04459
+  },
+  {
+    "coupon_rate": 0.0797,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEBS10HCCYV",
+    "issue_date": "2022-07-07",
+    "maturity": "2038-04-02",
+    "clean_price": 106.4376
+  },
+  {
+    "coupon_rate": 0.0939,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INE0SQJCVUXI",
+    "issue_date": "2026-07-07",
+    "maturity": "2030-09-10",
+    "spread": 0.02011
+  },
+  {
+    "coupon_rate": 0.0846,
+    "frequency": 4,
+    "day_count": "ACT/ACT-ICMA",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INE1Q7T9VA0U",
+    "issue_date": "2020-12-07",
+    "maturity": "2034-06-30",
+    "yield": 0.10926
+  },
+  {
+    "coupon_rate": 0.101,
+    "frequency": 4,
+    "day_count": "30E/360",
+    "bdc": "MODIFIED_FOLLOWING",
+    "eom": false,
+    "isin": "INEBDBXQ3TUL",
+    "issue_date": "2023-05-07",
+    "maturity": "2028-05-02",
+    "yield": 0.08501
+  },
+  {
+    "coupon_rate": 0.1154,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INEORPUL1GGU",
+    "issue_date": "2023-09-07",
+    "maturity": "2035-07-05",
+    "spread": 0.032
+  },
+  {
+    "coupon_rate": 0.0572,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEN2ROHC7MU",
+    "issue_date": "2025-02-07",
+    "maturity": "2038-05-17",
+    "spread": 0.03854
+  },
+  {
+    "coupon_rate": 0.0772,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEWI0S7R3W0",
+    "issue_date": "2026-01-07",
+    "maturity": "2031-04-06",
+    "yield": 0.10547
+  },
+  {
+    "coupon_rate": 0.0551,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INE619OC37S8",
+    "issue_date": "2024-10-07",
+    "maturity": "2033-01-24",
+    "yield": 0.0782
+  },
+  {
+    "coupon_rate": 0.0583,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEPCC6M1DA4",
+    "issue_date": "2023-11-07",
+    "maturity": "2035-06-01",
+    "clean_price": 91.4364
+  },
+  {
+    "coupon_rate": 0.1042,
+    "frequency": 1,
+    "day_count": "30E/360",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INEQ84DWOMH8",
+    "issue_date": "2021-04-07",
+    "maturity": "2036-05-29",
+    "spread": 0.00977
+  },
+  {
+    "coupon_rate": 0.0776,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEA5ZDRPR77",
+    "issue_date": "2025-07-07",
+    "maturity": "2031-03-13",
+    "yield": 0.09783
+  },
+  {
+    "coupon_rate": 0.0,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "bdc": "FOLLOWING",
+    "isin": "INECHDE4CF66",
+    "issue_date": "2026-04-07",
+    "maturity": "2027-07-22",
+    "yield": 0.07256
+  },
+  {
+    "coupon_rate": 0.0711,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEXQMV1HI9A",
+    "issue_date": "2022-10-07",
+    "maturity": "2032-09-11",
+    "clean_price": 95.6048
+  },
+  {
+    "coupon_rate": 0.0677,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INE8YC1DX5U0",
+    "issue_date": "2022-12-07",
+    "maturity": "2029-12-03",
+    "spread": 0.02173
+  },
+  {
+    "coupon_rate": 0.0741,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEE1O1IBUX9",
+    "issue_date": "2024-01-07",
+    "maturity": "2030-06-17",
+    "clean_price": 93.2436
+  },
+  {
+    "coupon_rate": 0.1157,
+    "frequency": 1,
+    "day_count": "30E/360",
+    "bdc": "MODIFIED_FOLLOWING",
+    "eom": false,
+    "isin": "INEGA4JPYC7F",
+    "issue_date": "2021-04-07",
+    "maturity": "2029-03-07",
+    "clean_price": 101.1841
+  },
+  {
+    "coupon_rate": 0.1179,
+    "frequency": 1,
+    "day_count": "ACT/365F",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INESTFC67PG9",
+    "issue_date": "2023-04-07",
+    "maturity": "2038-07-03",
+    "clean_price": 106.6912
+  },
+  {
+    "coupon_rate": 0.0778,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INEPLP3ZQXZW",
+    "issue_date": "2024-12-07",
+    "maturity": "2031-11-15",
+    "clean_price": 107.3263
+  },
+  {
+    "coupon_rate": 0.118,
+    "frequency": 2,
+    "day_count": "ACT/ACT-ICMA",
+    "bdc": "MODIFIED_FOLLOWING",
+    "eom": true,
+    "isin": "INEZJKG5472L",
+    "issue_date": "2022-07-07",
+    "maturity": "2030-09-06",
+    "yield": 0.12016
+  },
+  {
+    "coupon_rate": 0.0784,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INE8S0RNTBR4",
+    "issue_date": "2024-06-07",
+    "maturity": "2034-06-08",
+    "spread": 0.01302
+  },
+  {
+    "coupon_rate": 0.1148,
+    "frequency": 2,
+    "day_count": "ACT/ACT-ICMA",
+    "bdc": "MODIFIED_FOLLOWING",
+    "eom": false,
+    "isin": "INEN39B4EZC3",
+    "issue_date": "2021-10-07",
+    "maturity": "2030-09-24",
+    "spread": 0.04064
+  },
+  {
+    "coupon_rate": 0.1231,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "bdc": "FOLLOWING",
+    "eom": false,
+    "isin": "INEILCQKCUL1",
+    "issue_date": "2026-03-07",
+    "maturity": "2037-12-09",
+    "yield": 0.12391
+  },
+  {
+    "coupon_rate": 0.056,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INE2VABVV1Y5",
+    "issue_date": "2023-10-07",
+    "maturity": "2031-01-26",
+    "yield": 0.11154
+  },
+  {
+    "coupon_rate": 0.0,
+    "frequency": 2,
+    "day_count": "ACT/365F",
+    "bdc": "FOLLOWING",
+    "isin": "INEHRE1H27QG",
+    "issue_date": "2025-07-07",
+    "maturity": "2034-02-03",
+    "clean_price": 102.014
+  },
+  {
+    "coupon_rate": 0.0933,
+    "frequency": 4,
+    "day_count": "ACT/365F",
+    "bdc": "MODIFIED_FOLLOWING",
+    "eom": false,
+    "isin": "INE87H56WDSL",
+    "issue_date": "2022-02-07",
+    "maturity": "2032-06-19",
+    "clean_price": 102.604
+  },
+  {
+    "coupon_rate": 0.0584,
+    "frequency": 2,
+    "day_count": "30/360US",
+    "bdc": "FOLLOWING",
+    "isin": "INE9JV09TL34",
+    "issue_date": "2022-01-07",
+    "maturity": "2032-06-30",
+    "yield": 0.07411
+  }
+]

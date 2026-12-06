@@ -1,0 +1,32 @@
+[
+  {
+    "n_bonds": 10000,
+    "n_cashflows": 269140,
+    "schedule_build_s": 1.5193411329999549,
+    "schedule_build_bonds_per_s": 6581.800349375717,
+    "pack_s": 0.06276779700004909,
+    "price_s": 0.0027344449999873177,
+    "price_bonds_per_s": 3657049.2366993595,
+    "solve_s": 0.04865344200004529,
+    "solve_bonds_per_s": 205535.30416184515,
+    "solve_failures": 0,
+    "scalar_p50_us": 2.749,
+    "scalar_p99_us": 15.994,
+    "scalar_max_us": 57.06
+  },
+  {
+    "n_bonds": 100000,
+    "n_cashflows": 2665674,
+    "schedule_build_s": 16.608853590999956,
+    "schedule_build_bonds_per_s": 6020.885153337027,
+    "pack_s": 0.6481757269999662,
+    "price_s": 0.026712784999972428,
+    "price_bonds_per_s": 3743525.8060925966,
+    "solve_s": 0.5417070290000083,
+    "solve_bonds_per_s": 184601.6290107959,
+    "solve_failures": 0,
+    "scalar_p50_us": 2.819,
+    "scalar_p99_us": 16.089,
+    "scalar_max_us": 65.193
+  }
+]
